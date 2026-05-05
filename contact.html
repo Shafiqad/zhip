@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#1A2B6B" />
+<title>Contact, ZHIP &amp; ZHEP | Storing melden of offerte aanvragen</title>
+<meta name="description" content="Bel direct 070 – 7620180 of vraag een vrijblijvende offerte aan. ZHIP &amp; ZHEP, gevestigd in Den Haag, werkzaam in heel Zuid-Holland." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+<div id="site-header"></div>
+
+<main>
+ <section class="svc-hero">
+ <div class="container">
+ <nav class="breadcrumb"><a href="index.html">Home</a><span class="bc-sep">/</span><span>Contact</span></nav>
+ <div style="max-width: 720px" data-reveal>
+ <div class="eyebrow"><span class="eyebrow-dot"></span>Contact</div>
+ <h1 class="svc-hero-title">Eén belletje is genoeg.</h1>
+ <p class="svc-hero-sub">Bel ons voor spoed, vraag een offerte aan via het formulier, of stuur een appje met foto. We reageren binnen 5 minuten, beloofd.</p>
+ </div>
+ </div>
+ </section>
+
+ <section class="section">
+ <div class="container">
+ <div class="contact-grid">
+ <form class="contact-form" data-reveal onsubmit="event.preventDefault(); alert('Bedankt! We nemen zo snel mogelijk contact met je op.'); this.reset();">
+ <h2 class="h2" style="font-size: 28px; margin-bottom: 8px">Offerte aanvragen</h2>
+ <p style="font-size: 14.5px; color: var(--c-slate); margin: 0 0 28px">Vul het formulier in, je ontvangt binnen 4 uur een reactie tijdens kantooruren, of binnen 1 uur bij spoed.</p>
+
+ <div class="form-row form-row-2">
+ <div>
+ <label class="form-label">Naam *</label>
+ <input class="form-input" type="text" name="name" required placeholder="Voor- en achternaam" />
+ </div>
+ <div>
+ <label class="form-label">Telefoon *</label>
+ <input class="form-input" type="tel" name="phone" required placeholder="06 ..." />
+ </div>
+ </div>
+
+ <div class="form-row">
+ <div>
+ <label class="form-label">E-mailadres *</label>
+ <input class="form-input" type="email" name="email" required placeholder="naam@email.nl" />
+ </div>
+ </div>
+
+ <div class="form-row form-row-2">
+ <div>
+ <label class="form-label">Type werk</label>
+ <select class="form-select" name="type">
+ <option>CV-ketel storing</option>
+ <option>CV-onderhoud</option>
+ <option>Loodgieter spoed</option>
+ <option>Waterlekkage / lekdetectie</option>
+ <option>Daklekkage</option>
+ <option>Elektrastoring</option>
+ <option>Groepenkast vervangen</option>
+ <option>Kortsluiting</option>
+ <option>Anders / weet ik niet</option>
+ </select>
+ </div>
+ <div>
+ <label class="form-label">Urgentie</label>
+ <select class="form-select" name="urgency">
+ <option>SPOED, bel mij direct</option>
+ <option>Vandaag of morgen</option>
+ <option>Deze week</option>
+ <option>Inplannen op afspraak</option>
+ </select>
+ </div>
+ </div>
+
+ <div class="form-row">
+ <div>
+ <label class="form-label">Postcode</label>
+ <input class="form-input" type="text" name="postcode" placeholder="2511 AB" />
+ <div class="form-helper">We werken in heel Zuid-Holland, postcode helpt ons de juiste monteur te kiezen.</div>
+ </div>
+ </div>
+
+ <div class="form-row">
+ <div>
+ <label class="form-label">Beschrijving van het probleem</label>
+ <textarea class="form-textarea" name="message" placeholder="Wat is er aan de hand? Foutcode, geluid, datum eerste storing..., hoe meer info, hoe sneller we kunnen helpen."></textarea>
+ </div>
+ </div>
+
+ <div style="display:flex; align-items:center; gap: 14px; flex-wrap: wrap; margin-top: 6px">
+ <button type="submit" class="form-submit">
+ Verstuur aanvraag
+ <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+ </button>
+ <span style="font-size: 12px; color: var(--c-slate)">* verplichte velden · GDPR-conform</span>
+ </div>
+ </form>
+
+ <aside class="contact-side">
+ <div class="contact-block" data-reveal data-delay="1">
+ <h3>Direct contact</h3>
+ <p class="contact-block-sub">24/7 bereikbaar, ook 's nachts en in het weekend.</p>
+ <ul class="contact-block-list">
+ <li>
+ <span class="contact-block-icon">📞</span>
+ <div class="contact-block-text">
+ <strong>070 – 7620180</strong><br>
+ <span>Spoednummer · 24/7 bemand</span>
+ </div>
+ </li>
+ <li>
+ <span class="contact-block-icon">💬</span>
+ <div class="contact-block-text">
+ <strong>WhatsApp 06 - 1234 5678</strong><br>
+ <span>Stuur je probleem met foto</span>
+ </div>
+ </li>
+ <li>
+ <span class="contact-block-icon">✉️</span>
+ <div class="contact-block-text">
+ <strong>info@zhip.nl</strong><br>
+ <span>Reactie binnen 4 uur</span>
+ </div>
+ </li>
+ <li>
+ <span class="contact-block-icon">📍</span>
+ <div class="contact-block-text">
+ <strong>Verrijn Stuartlaan 18</strong><br>
+ <span>2288 EL · Den Haag</span>
+ </div>
+ </li>
+ <li>
+ <span class="contact-block-icon">🕐</span>
+ <div class="contact-block-text">
+ <strong>Openingstijden</strong><br>
+ <span>Spoed: 24/7<br>Kantoor: ma-vr 08:00, 18:00</span>
+ </div>
+ </li>
+ </ul>
+ </div>
+
+ <div style="background: #fff; border: 1px solid var(--c-line); border-radius: var(--radius-xl); padding: 26px;">
+ <div style="font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--c-mist); margin-bottom: 10px">Bedrijfsgegevens</div>
+ <ul style="display:flex; flex-direction:column; gap:8px; font-size: 14px; color: var(--c-ink-2)">
+ <li><strong style="color:var(--c-slate); font-weight: 600; display: inline-block; width: 80px">Bedrijf</strong> ZH Partners B.V.</li>
+ <li><strong style="color:var(--c-slate); font-weight: 600; display: inline-block; width: 80px">KvK</strong> 88123456</li>
+ <li><strong style="color:var(--c-slate); font-weight: 600; display: inline-block; width: 80px">BTW</strong> NL004563021B01</li>
+ <li><strong style="color:var(--c-slate); font-weight: 600; display: inline-block; width: 80px">IBAN</strong> NL81 RABO 0123 4567 89</li>
+ </ul>
+ </div>
+ </aside>
+ </div>
+ </div>
+ </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/site.js?v=1"></script>
+</body>
+</html>
